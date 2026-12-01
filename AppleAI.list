@@ -10,3 +10,6 @@ DOMAIN-SUFFIX,gateway.icloud.com
 DOMAIN-SUFFIX,cp4.cloudflare.com
 DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,aapps.mzstatic.com
+
+# App Stote
+DOMAIN-SUFFIX,apps.apple.com
