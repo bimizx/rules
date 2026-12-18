@@ -13,3 +13,44 @@ DOMAIN-SUFFIX,aapps.mzstatic.com
 
 # App Stote
 DOMAIN-SUFFIX,apps.apple.com
+
+
+
+# Apple 地图 / 定位 / 地理配置（去高德标 & 防黑格）
+DOMAIN-SUFFIX,ls.apple.com
+# Apple News & News+
+DOMAIN-SUFFIX,news-edge.apple.com
+DOMAIN-SUFFIX,news-events.apple.com
+DOMAIN-SUFFIX,apple.news
+# Siri / Spotlight 联网建议 / Apple Intelligence PCC 私有云中继
+DOMAIN,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN-SUFFIX,siri.apple.com
+DOMAIN-SUFFIX,cp4.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
+# iCloud Private Relay / OHTTP 隐私中继
+DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN-SUFFIX,mask-api.icloud.com
+DOMAIN-SUFFIX,mask-api.fe.apple-dns.net
+DOMAIN-SUFFIX,mask.apple-dns.net
+DOMAIN-SUFFIX,mask-t.apple-dns.net
+# Siri ChatGPT 扩展（OpenAI，需避开香港/大陆节点）
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,oaiusercontent.com
+# Apple TV+ / Books / Podcasts / Music
+DOMAIN-SUFFIX,tv.apple.com
+DOMAIN-SUFFIX,uts-api.itunes.apple.com
+DOMAIN-SUFFIX,books.apple.com
+DOMAIN-SUFFIX,podcasts.apple.com
+# 系统 AI 守护进程（防直连 17.0.0.0/8）
+PROCESS-NAME,assistantd
+PROCESS-NAME,Siri
+PROCESS-NAME,SiriPreferenceExtension
+PROCESS-NAME,BlackPowderInferenceExtension
+PROCESS-NAME,generativeexperiencesd
+PROCESS-NAME,modelmanagerd
